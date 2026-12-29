@@ -16,7 +16,7 @@ https://api.github.com/repos/RaoInfotech/Supersee-Mac-Staging-Distribution/relea
 ## Install
 
 1. Open the latest [Releases](https://github.com/RaoInfotech/Supersee-Mac-Staging-Distribution/releases) page.
-2. Download `SuperSee-Staging-<version>.dmg`.
+2. Download `SuperSee-Staging-VERSION.dmg`.
 3. Open the disk image and drag **SuperSee_Staging** into **Applications**.
 4. Launch the staging app and grant Screen Recording, Accessibility, and Camera when macOS asks.
 
@@ -24,14 +24,14 @@ Staging builds can sit next to a production SuperSee install. Do not publish a s
 
 ## Release assets
 
-Each staging release uses tag `<version>` (example: `5.1.15`) and release name `v<version>`. Do not mark the release as a prerelease, or `/releases/latest` will skip it.
+Each staging release uses tag `VERSION` (example: `5.1.15`) and release name `vVERSION`. Do not mark the release as a prerelease, or `/releases/latest` will skip it.
 
 Upload:
 
 | Asset | Purpose |
 |---|---|
-| `SuperSee-Staging-<version>.dmg` | First install. App plus Applications shortcut. |
-| `SuperSee-Staging-<version>.zip` | Signed `SuperSee_Staging.app` for the in-app updater. |
+| `SuperSee-Staging-VERSION.dmg` | First install. App plus Applications shortcut. |
+| `SuperSee-Staging-VERSION.zip` | Signed `SuperSee_Staging.app` for the in-app updater. |
 | `SHA256SUMS.txt` | SHA-256 hashes of the DMG and zip. |
 
 ## System requirements
